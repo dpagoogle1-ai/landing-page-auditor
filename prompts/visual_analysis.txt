@@ -1,0 +1,30 @@
+Analiza los dos screenshots de la landing page (desktop 1440px y móvil 390px) y evalúa si hay problemas de superposición entre imágenes y texto.
+
+Responde ÚNICAMENTE con el siguiente JSON (sin texto adicional, sin markdown):
+
+{
+  "status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE",
+  "observation": "Descripción específica de lo que observas en ambas versiones"
+}
+
+CRITERIO A EVALUAR — Superposición imágenes/texto:
+
+Busca estos problemas en AMBAS versiones (desktop y móvil):
+- Texto que no se puede leer porque una imagen lo cubre o el contraste es muy bajo
+- Imágenes que se superponen entre sí o con elementos del layout
+- Texto cortado por los bordes de la pantalla en móvil
+- Elementos que se salen del viewport o se montan uno encima del otro
+- Hero/banner donde el texto queda ilegible por el fondo (imagen con poco contraste)
+- En móvil: columnas que no se apilan correctamente y se superponen
+
+Criterios de evaluación:
+- BIEN: No hay superposiciones problemáticas en ninguna versión. Texto siempre legible sobre imágenes.
+- OPTIMIZAR: Problemas menores de contraste o superposición en una sola versión (generalmente móvil)
+- MAL: Superposiciones evidentes que impiden leer contenido importante, o problemas serios en móvil
+- NO_VERIFICABLE: El screenshot está en blanco, no cargó o no se puede determinar
+
+IMPORTANTE:
+- Evalúa ambos screenshots juntos para dar UN solo resultado
+- En la observación menciona específicamente qué sección tiene el problema (hero, sección de beneficios, etc.)
+- Si móvil está bien pero desktop mal (o viceversa), indícalo en la observación
+- La observación debe estar en español y tener máximo 250 caracteres

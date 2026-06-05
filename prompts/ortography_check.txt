@@ -1,0 +1,28 @@
+Revisa el siguiente texto extraído de una landing page y detecta errores ortográficos, gramaticales o de redacción.
+
+TEXTO:
+{{TEXT}}
+
+Responde ÚNICAMENTE con el siguiente JSON (sin texto adicional):
+
+{
+  "status": "BIEN|OPTIMIZAR|MAL",
+  "errors_found": ["error 1", "error 2"],
+  "observation": "Resumen del análisis ortográfico"
+}
+
+CRITERIOS:
+- BIEN: Texto limpio, sin errores detectables, redacción profesional y coherente
+- OPTIMIZAR: 1-2 errores menores (tildes, comas) o redacción algo informal pero comprensible
+- MAL: 3+ errores ortográficos o gramaticales, o fragmentos incoherentes
+
+Ejemplos de errores a detectar:
+- Palabras sin tilde (mas, el, tu cuando deben llevarla)
+- Uso incorrecto de mayúsculas
+- Palabras duplicadas o faltantes
+- Oraciones sin sentido o incompletas
+- Anglicismos innecesarios cuando existe término en español
+- Puntuación incorrecta
+
+IMPORTANTE: Ignora tecnicismos, nombres de marca y términos técnicos del sector.
+La observación debe estar en español y tener máximo 200 caracteres.

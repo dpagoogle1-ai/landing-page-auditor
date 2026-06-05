@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+selenium
+webdriver-manager
+beautifulsoup4
+anthropic
+gspread
+google-auth
+httpx
+python-dotenv
+pydantic
+
+# Dev
+pytest
+pytest-asyncio

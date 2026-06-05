@@ -1,0 +1,84 @@
+Analiza el siguiente texto extraído de una landing page y evalúa los 11 criterios indicados.
+
+TEXTO DE LA PÁGINA:
+{{PAGE_TEXT}}
+
+Responde ÚNICAMENTE con el siguiente JSON (sin texto adicional, sin markdown):
+
+{
+  "8":  {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "9":  {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "10": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "11": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "12": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "13": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "14": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "15": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "16": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "17": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"},
+  "18": {"status": "BIEN|OPTIMIZAR|MAL|NO_VERIFICABLE", "observation": "descripción específica (máx 200 chars)"}
+}
+
+CRITERIOS A EVALUAR:
+
+8. BANNER/CARRUSEL con imágenes y texto FUERA de la imagen:
+- BIEN: Existe hero/banner claro con propuesta de valor en texto HTML (no embebido en imagen)
+- OPTIMIZAR: Existe banner pero el texto principal parece estar dentro de la imagen
+- MAL: No hay banner identificable o no comunica ningún beneficio
+
+9. SECCIONES QUE DESCRIBAN EL PRODUCTO/SERVICIO:
+- BIEN: Descripción clara y detallada del producto o servicio ofrecido
+- OPTIMIZAR: Descripción existe pero es vaga o muy corta
+- MAL: No hay descripción del producto/servicio
+
+10. SECCIÓN BENEFICIOS Y/O DIFERENCIALES:
+- BIEN: Sección de beneficios clara con 3+ beneficios específicos
+- OPTIMIZAR: Beneficios mencionados de forma genérica
+- MAL: No se identifican beneficios o diferenciales
+
+11. SECCIÓN TESTIMONIOS:
+- BIEN: Testimonios con nombre, empresa o resultado específico
+- OPTIMIZAR: Testimonios genéricos o sin datos de quien opina
+- MAL: No hay testimonios
+- NO_VERIFICABLE: No se puede determinar por el texto
+
+12. SECCIÓN DATOS DE CONFIANZA (logos, certificaciones, números, años de experiencia):
+- BIEN: Múltiples elementos de confianza verificables
+- OPTIMIZAR: Algunos datos de confianza pero poco específicos
+- MAL: No hay elementos de confianza
+
+13. SECCIÓN FAQ (mínimo 5 preguntas frecuentes):
+- BIEN: FAQ con 5 o más preguntas relevantes
+- OPTIMIZAR: FAQ con menos de 5 preguntas o muy genéricas
+- MAL: No hay sección FAQ
+
+14. SECCIÓN FORMULARIO:
+- BIEN: Formulario de contacto o conversión presente y visible
+- OPTIMIZAR: Formulario existe pero muy al fondo o con demasiados campos
+- MAL: No hay formulario
+
+15. BOTONES CTA DE REDIRECCIONAMIENTO A FORMULARIOS:
+- BIEN: Múltiples CTAs con verbos de acción que llevan al formulario
+- OPTIMIZAR: CTAs presentes pero pocos o sin verbo de acción claro
+- MAL: No hay CTAs o solo texto sin botón
+
+16. BUENA ORTOGRAFÍA EN TODOS LOS TEXTOS:
+- BIEN: Texto limpio sin errores detectables
+- OPTIMIZAR: 1-2 errores menores de tildes o puntuación
+- MAL: 3+ errores ortográficos o gramaticales, o texto incoherente
+
+17. SECCIÓN DE BLOG ACORDE AL PRODUCTO/SERVICIO:
+- BIEN: Sección de blog o artículos relacionados con el servicio presente
+- OPTIMIZAR: Blog existe pero los artículos no están relacionados con el servicio
+- MAL: No hay sección de blog
+- NO_VERIFICABLE: No se puede determinar por el texto
+
+18. COMUNICACIÓN ADAPTADA AL OBJETIVO (ventas, leads, informativa, etc.):
+- BIEN: El tono y los mensajes están claramente orientados al objetivo de conversión
+- OPTIMIZAR: Comunicación existe pero es genérica o mezclada en su objetivo
+- MAL: La comunicación no está orientada a ningún objetivo claro
+
+IMPORTANTE:
+- Sé específico en las observaciones — menciona texto exacto cuando sea relevante
+- Las observaciones deben estar en español
+- Si el texto está truncado, usa NO_VERIFICABLE con la razón
